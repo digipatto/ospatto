@@ -1,41 +1,5 @@
 [
   {
-    "data": "2026-11-19",
-    "horario": "",
-    "local": "Bali",
-    "endereco": "",
-    "cidade": "",
-    "passagem_de_som": false,
-    "horario_passagem": "",
-    "contato": "",
-    "status": "confirmado",
-    "observacoes": "Adicionado pelo usuário — 19/11 Bali"
-  },
-  {
-    "data": "2026-11-27",
-    "horario": "",
-    "local": "Ribeirão Vermelho",
-    "endereco": "",
-    "cidade": "",
-    "passagem_de_som": false,
-    "horario_passagem": "",
-    "contato": "",
-    "status": "confirmado",
-    "observacoes": "Data a definir: 27 ou 28/11. Local anotado como 'Ribeirão Vermei'."
-  },
-  {
-    "data": "2026-12-05",
-    "horario": "21:30",
-    "local": "Formatura Prima do Thiaguim - Grann Hall",
-    "endereco": "",
-    "cidade": "",
-    "passagem_de_som": false,
-    "horario_passagem": "",
-    "contato": "",
-    "status": "confirmado",
-    "observacoes": "Formatura da sobrinha (Thiatrim)."
-  },
-  {
     "data": "2026-12-12",
     "horario": "16:00",
     "local": "Libidine",
@@ -70,6 +34,18 @@
     "contato": "",
     "status": "confirmado",
     "observacoes": "Aniversário do Horse"
+  },
+  {
+    "data": "2026-12-26",
+    "horario": "15:00",
+    "local": "Festa da família Ze e Gabi",
+    "endereco": "",
+    "cidade": "",
+    "passagem_de_som": false,
+    "horario_passagem": "",
+    "contato": "",
+    "status": "confirmado",
+    "observacoes": "Adicionado pelo usuário — 26/12 15h Festa da família Ze e Gabi"
   },
   {
     "data": "2026-12-31",
